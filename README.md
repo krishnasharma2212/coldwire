@@ -1,22 +1,23 @@
+<img src=".github/assets/banner.jpg" alt="Coldwire. An old telephone pole at blue hour, its wires thick with frost. Finds the business. Builds the proof. Makes the call. Keeps the promise." width="100%">
+
 <div align="center">
 
 # Coldwire
 
-**An autonomous outbound engine.**
-It finds businesses that need what you sell, builds each one a personalised proof,
-phones the owner in their own language, and keeps the promise it made on the call —
-end to end, unattended.
+**An autonomous outbound engine.** It finds businesses that need what you sell, builds each one<br>
+a personalised proof, phones the owner in their own language, and keeps the promise it made on the call.
 
 [![CI](https://github.com/krishnasharma2212/coldwire/actions/workflows/ci.yml/badge.svg)](https://github.com/krishnasharma2212/coldwire/actions/workflows/ci.yml)
-[![Go](https://img.shields.io/badge/Go-1.25-00ADD8?logo=go&logoColor=white)](services/voice)
-[![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)](services/discovery)
-[![Node](https://img.shields.io/badge/Node-20+-339933?logo=nodedotjs&logoColor=white)](services/messaging)
-[![License](https://img.shields.io/badge/License-MIT-black)](LICENSE)
-[![Status](https://img.shields.io/badge/status-research%20prototype-orange)](#status--intended-use)
+[![Go](https://img.shields.io/badge/Go-1.25-33465c?style=flat-square&logo=go&logoColor=white)](services/voice)
+[![Python](https://img.shields.io/badge/Python-3.11+-33465c?style=flat-square&logo=python&logoColor=white)](services/discovery)
+[![Node](https://img.shields.io/badge/Node-20+-33465c?style=flat-square&logo=nodedotjs&logoColor=white)](services/messaging)
+[![Status](https://img.shields.io/badge/status-research_prototype-b8652a?style=flat-square)](#status--intended-use)
 
-<img src="docs/media/hero.jpg" width="620" alt="Coldwire system walkthrough">
-
-<sub>▶ <a href="docs/media/system-walkthrough.mp4">Watch the 60-second system walkthrough</a> · <a href="docs/media/system-walkthrough.jpg">contact sheet</a></sub>
+[**Watch the 60-second walkthrough**](docs/media/system-walkthrough.mp4) ·
+[Architecture](docs/architecture.md) ·
+[Engineering log](docs/engineering-log.md) ·
+[A real 50-dial run, defect by defect](docs/campaign-teardown.md) ·
+[Compliance](docs/compliance.md)
 
 </div>
 
@@ -623,3 +624,5 @@ explicitly overridden, and the override has to be typed.
 [MIT](LICENSE). The lead data, call recordings and campaign logs that this system
 produced are **not** in this repository and never will be — every fixture here is
 synthetic.
+
+<sub>Made by <a href="https://www.krishnasharma.online">Krishna Sharma</a>. Banner photo generated with Google Flow (Nano Banana 3). The text on it is set in HTML.</sub>
